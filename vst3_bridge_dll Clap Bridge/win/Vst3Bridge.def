@@ -1,0 +1,4 @@
+LIBRARY Vst3Bridge
+EXPORTS
+	VSTPluginMain
+	main=VSTPluginMain
